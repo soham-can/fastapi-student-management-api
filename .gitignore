@@ -1,0 +1,23 @@
+# Virtual environment
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE
+.vscode/
+
+# Temporary testing scripts
+test_crud.py
+test_db.py
+create_tables.py
+
+# Python testing cache
+.pytest_cache/
+.coverage
