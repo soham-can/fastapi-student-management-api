@@ -49,8 +49,8 @@ fastapi-prac/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd fastapi-prac
+git clone https://github.com/soham-can/fastapi-student-management-api.git
+cd fastapi-student-management-api
 ```
 
 ### 2. Create a virtual environment
