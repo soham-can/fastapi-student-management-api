@@ -19,8 +19,6 @@ def get_students(db: Session = Depends(get_db),
     limit: int = Query(default=10, ge=1, le=100),
     skip : int = Query(default=0, ge=0)
 ):
-    results = db.query(Student).all()
-
     stmt = select(Student)
 
     if department:
